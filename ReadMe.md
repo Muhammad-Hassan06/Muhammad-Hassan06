@@ -1,5 +1,46 @@
-# 💫 About Me:
-🛠 I’m currently working on<br>Building full-stack web applications (MERN stack), AI automation systems, and data-driven projects using Python.<br><br>🤝 I’m looking to collaborate on<br>Web development projects, AI tools, data science research, and open-source contributions.<br><br>🆘 I’m looking for help with<br>System design, cloud deployment, and optimizing machine learning models.<br><br>🌱 I’m currently learning<br>Data Structures & Algorithms, React.js, Backend Development, Data Science, and AI workflows.<br><br>💬 Ask me about<br>JavaScript, C++, Python, Data Analysis, Machine Learning basics, and full-stack development.<br><br>🧰 Development Tools I Use<br>VS Code, Git & GitHub, Postman, MongoDB, MySQL, Jupyter Notebook, Pandas, NumPy, Matplotlib, and basic TensorFlow.<br><br>⚡ Fun fact<br>I enjoy combining development and data science to build smart, scalable solutions.
+# 💫 About Me
+
+I'm a third-year Computer Science student at NED University with a strong interest in Software Engineering, Full-Stack Development, Data Analytics, and Artificial Intelligence.
+
+I enjoy turning ideas into practical solutions by combining programming, software development, and data-driven problem-solving. My focus is on strengthening my technical foundations while building projects that help me gain hands-on experience with real-world technologies.
+
+### 🛠 What I'm Working On
+- Developing full-stack web applications using the MERN stack.
+- Building Python-based applications, automation tools, and AI-powered projects.
+- Exploring data analysis, data visualization, and machine learning workflows.
+- Improving my problem-solving and software development skills through practical projects.
+
+### 🌱 Currently Learning
+- **Programming:** Python, JavaScript, C++ and SQL.
+- **Web Development:** React.js, Node.js, Express.js and backend development.
+- **Data Analytics:** Pandas, NumPy, Matplotlib, Power BI and exploratory data analysis.
+- **AI & Machine Learning:** Machine learning fundamentals, model development, Generative AI and AI automation.
+- **Core CS:** Data Structures & Algorithms, Object-Oriented Programming and database management.
+
+### 🧰 Technologies & Tools
+Python | JavaScript | C++ | SQL | React.js | Node.js | Express.js | MongoDB | MySQL | Pandas | NumPy | Matplotlib | Power BI | Git | GitHub | VS Code | Postman | Jupyter Notebook
+
+### 🤝 Open to Collaboration
+I'm interested in collaborating on:
+- Full-stack and web development projects.
+- Python development and automation.
+- Data analytics and machine learning projects.
+- Generative AI and AI-powered applications.
+- Open-source contributions and practical software solutions.
+
+### 🎯 Career Interests
+I'm actively exploring internship and entry-level opportunities in:
+- Software Engineering & Development
+- Python and Full-Stack Development
+- Data Analytics & Data Science
+- Data Engineering
+- Artificial Intelligence & Machine Learning
+
+I'm always eager to learn, collaborate, take on technical challenges, and grow as a developer.
+
+📩 Feel free to connect with me to discuss technology, projects, learning opportunities, or potential collaborations.
+
+⚡ **My goal:** To combine software engineering, data, and AI to build useful, intelligent, and scalable solutions.
 
 
 ## 🌐 Socials:
